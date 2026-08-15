@@ -1,3 +1,5 @@
+
+
 # Thoughtless
 
 [![Platform iOS](https://img.shields.io/badge/platform-iOS-blue.svg?style=flat)](http://developer.apple.com/ios)
@@ -39,7 +41,7 @@ ps: Make sure your device has iCloud pre-enabled.
 
 1. Install [Xcode 8](https://developer.apple.com/xcode/)
 2. Download [Thoughtless source code](https://github.com/yoha/Thoughtless/releases/latest)
-3. Open `Thoughtless.xcworkspace` in Xcode
+3. Run `pod install` in the project directory, then open `Thoughtless.xcworkspace` in Xcode
 4. Open Xcode's Preferences -> Accounts -> add your Apple ID
 5. In Xcode's project navigator, click Thoughtless on the very top and go to Targets list -> Thoughtless -> General -> Identity and add a word to the end of the entry in Bundle Identifier to make it unique. Also select your Apple ID in Signing -> Team
 6. Connect your iPhone or iPad and select it in Xcode's Product menu -> Destination
